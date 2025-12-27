@@ -1,0 +1,88 @@
+.coach-container {
+  padding: 20px;
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+
+.coach-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.coach-card {
+  padding: 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.coach-card span {
+  display: block;
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.blue {
+  background: #1e88e5;
+}
+.green {
+  background: #43a047;
+}
+.orange {
+  background: #fb8c00;
+}
+.purple {
+  background: #8e24aa;
+}
+
+.coach-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.athlete-list,
+.chart-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.athlete-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.athlete-list li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+/* Top bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Logout button */
+.logout-btn {
+  background: linear-gradient(135deg, #e53935, #c62828);
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.logout-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  background: #43a047;
+}
